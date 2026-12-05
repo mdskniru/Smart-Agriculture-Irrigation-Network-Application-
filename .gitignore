@@ -1,0 +1,7 @@
+*.class
+*.jar
+backend/java/target/
+.idea/
+.vscode/
+Thumbs.db
+desktop.ini
