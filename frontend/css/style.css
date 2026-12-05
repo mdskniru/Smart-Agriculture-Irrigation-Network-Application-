@@ -22,8 +22,8 @@ button,input,select,textarea{font:inherit}
 button{cursor:pointer}
 svg{display:block}
 .sidebar{position:fixed;z-index:20;inset:0 auto 0 0;width:var(--sidebar-width);height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden;padding:19px 13px 12px;background:var(--navy);color:#fff}
-.brand{display:flex;flex:0 0 auto;align-items:center;padding:0 3px 14px;border-bottom:1px solid rgba(255,255,255,.12)}
-.brand-logo{display:block;width:100%;height:100px;border-radius:5px;background:#000;object-fit:cover;object-position:center}
+.brand{display:flex;flex:0 0 auto;align-items:center;justify-content:center;padding:8px 12px 14px;background:transparent;border:none;border-bottom:1px solid rgba(255,255,255,.12);box-shadow:none}
+.brand-logo{display:block;width:100%;height:auto;margin:0 auto;border:none;border-radius:0;background:transparent;box-shadow:none;object-fit:contain;object-position:center;mix-blend-mode:normal}
 .brand-mark{display:grid;width:40px;height:40px;flex:0 0 40px;place-items:center;border-radius:10px;background:rgba(243,107,11,.16);color:#ff8a3d}
 .brand-mark svg{width:27px;height:27px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .brand strong{display:block;color:#fff;font-size:18px;font-weight:750;letter-spacing:-.45px;line-height:1.1}
